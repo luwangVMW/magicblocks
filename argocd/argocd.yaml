@@ -1,7 +1,7 @@
 apiVersion: argocd-service.vsphere.vmware.com/v1alpha1
 kind: ArgoCD
 metadata:
-  name: argocd-1
+  name: argocd-2
 spec:
   version: 3.5.3+vmware.1-vks.1
   rbac:
